@@ -3,7 +3,7 @@
 
 ## 🙇 Introduce
 &nbsp;&nbsp; - [서비스 소개](https://github.com/lshare-growth/lshare-server/wiki/%F0%9F%8E%B6-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C) <br/>
-&nbsp;&nbsp; - [팀 소개]() <br/>
+&nbsp;&nbsp; - [팀 소개](https://github.com/lshare-growth/lshare-server/wiki/%F0%9F%91%AC-%ED%8C%80%EC%9B%90) <br/>
 
 ## 🔖 Backend
 &nbsp;&nbsp; - [사용된 기술](https://github.com/lshare-growth/lshare-server/wiki/%F0%9F%92%AB-%EC%82%AC%EC%9A%A9%EB%90%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D) <br/>
